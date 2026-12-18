@@ -1,0 +1,591 @@
+{
+  "titulo": "Mapa das Bobinas — Portão 4",
+  "atualizado_em": "2026-12-18",
+  "celulas": [
+    {
+      "block": "principal",
+      "row": 0,
+      "col": 0,
+      "cable": "144 DD",
+      "owner": "PABLO",
+      "qty": 1,
+      "note": "3000m"
+    },
+    {
+      "block": "principal",
+      "row": 0,
+      "col": 1,
+      "cable": "72 AS120",
+      "owner": "EDNA",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 0,
+      "col": 2,
+      "cable": "72 AS120",
+      "owner": "EDNA",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 0,
+      "col": 3,
+      "cable": "Cabo serviço",
+      "owner": "OUTRO",
+      "qty": 26,
+      "note": "200 m"
+    },
+    {
+      "block": "principal",
+      "row": 0,
+      "col": 4,
+      "cable": "Sobra de cabo",
+      "owner": "OUTRO",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 0,
+      "col": 5,
+      "cable": "48 DD",
+      "owner": "PABLO",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 0,
+      "col": 6,
+      "cable": "72 DD",
+      "owner": "PABLO",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 1,
+      "col": 0,
+      "cable": "144 DD",
+      "owner": "PABLO",
+      "qty": 1,
+      "note": "3000 m"
+    },
+    {
+      "block": "principal",
+      "row": 1,
+      "col": 1,
+      "cable": "72 AS120",
+      "owner": "EDNA",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 1,
+      "col": 2,
+      "cable": "72 AS120",
+      "owner": "EDNA",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 1,
+      "col": 3,
+      "cable": "36 AS80",
+      "owner": "EDNA",
+      "qty": 2,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 1,
+      "col": 4,
+      "cable": "48 DD",
+      "owner": "PABLO",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 1,
+      "col": 5,
+      "cable": "48 DD",
+      "owner": "PABLO",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 1,
+      "col": 6,
+      "cable": "72 DD",
+      "owner": "PABLO",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 2,
+      "col": 0,
+      "cable": "144 DD",
+      "owner": "PABLO",
+      "qty": 1,
+      "note": "3000 m"
+    },
+    {
+      "block": "principal",
+      "row": 2,
+      "col": 1,
+      "cable": "72 AS120",
+      "owner": "EDNA",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 2,
+      "col": 2,
+      "cable": "72 AS120",
+      "owner": "EDNA",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 2,
+      "col": 3,
+      "cable": "36 AS80",
+      "owner": "EDNA",
+      "qty": 2,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 2,
+      "col": 4,
+      "cable": "24 DD",
+      "owner": "PABLO",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 2,
+      "col": 5,
+      "cable": "48 DD",
+      "owner": "PABLO",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 2,
+      "col": 6,
+      "cable": "72 DD",
+      "owner": "PABLO",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 3,
+      "col": 0,
+      "cable": "144 DD",
+      "owner": "PABLO",
+      "qty": 1,
+      "note": "3000 m"
+    },
+    {
+      "block": "principal",
+      "row": 3,
+      "col": 1,
+      "cable": "72 AS120",
+      "owner": "EDNA",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 3,
+      "col": 2,
+      "cable": "72 AS120",
+      "owner": "EDNA",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 3,
+      "col": 3,
+      "cable": "36 AS80",
+      "owner": "EDNA",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 3,
+      "col": 4,
+      "cable": "24 DD",
+      "owner": "PABLO",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 3,
+      "col": 5,
+      "cable": "48 DD",
+      "owner": "PABLO",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 3,
+      "col": 6,
+      "cable": "72 DD",
+      "owner": "PABLO",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 4,
+      "col": 0,
+      "cable": "72 AS120",
+      "owner": "EDNA",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 4,
+      "col": 1,
+      "cable": "72 AS120",
+      "owner": "EDNA",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 4,
+      "col": 2,
+      "cable": "72 DD",
+      "owner": "EDNA",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 4,
+      "col": 3,
+      "cable": "36 DD",
+      "owner": "PABLO",
+      "qty": 1,
+      "note": "2100 m"
+    },
+    {
+      "block": "principal",
+      "row": 4,
+      "col": 4,
+      "cable": "24 DD",
+      "owner": "PABLO",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 4,
+      "col": 5,
+      "cable": "48 DD",
+      "owner": "PABLO",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 4,
+      "col": 6,
+      "cable": "72 AS80 1480m + 12 AS80 + 48DD 578m",
+      "owner": "PABLO",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 5,
+      "col": 0,
+      "cable": "",
+      "owner": "",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 5,
+      "col": 1,
+      "cable": "",
+      "owner": "",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 5,
+      "col": 2,
+      "cable": "12 DD",
+      "owner": "PABLO",
+      "qty": 2,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 5,
+      "col": 3,
+      "cable": "",
+      "owner": "",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 5,
+      "col": 4,
+      "cable": "24 DD",
+      "owner": "PABLO",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 5,
+      "col": 5,
+      "cable": "",
+      "owner": "",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 5,
+      "col": 6,
+      "cable": "",
+      "owner": "",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 6,
+      "col": 0,
+      "cable": "",
+      "owner": "",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 6,
+      "col": 1,
+      "cable": "",
+      "owner": "",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 6,
+      "col": 2,
+      "cable": "",
+      "owner": "",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 6,
+      "col": 3,
+      "cable": "",
+      "owner": "",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 6,
+      "col": 4,
+      "cable": "",
+      "owner": "",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 6,
+      "col": 5,
+      "cable": "",
+      "owner": "",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "principal",
+      "row": 6,
+      "col": 6,
+      "cable": "",
+      "owner": "",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "direita",
+      "row": 0,
+      "col": 0,
+      "cable": "12 AS80",
+      "owner": "EDNA",
+      "qty": 2,
+      "note": ""
+    },
+    {
+      "block": "direita",
+      "row": 0,
+      "col": 1,
+      "cable": "24 AS120",
+      "owner": "EDNA",
+      "qty": 2,
+      "note": ""
+    },
+    {
+      "block": "direita",
+      "row": 0,
+      "col": 2,
+      "cable": "24 AS120",
+      "owner": "EDNA",
+      "qty": 2,
+      "note": ""
+    },
+    {
+      "block": "direita",
+      "row": 0,
+      "col": 3,
+      "cable": "Cabo 144 = 1000m + Cabo 24 AS120",
+      "owner": "OUTRO",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "direita",
+      "row": 1,
+      "col": 0,
+      "cable": "12 AS80",
+      "owner": "EDNA",
+      "qty": 2,
+      "note": ""
+    },
+    {
+      "block": "direita",
+      "row": 1,
+      "col": 1,
+      "cable": "24 AS120",
+      "owner": "EDNA",
+      "qty": 1,
+      "note": "+ 12 AS80"
+    },
+    {
+      "block": "direita",
+      "row": 1,
+      "col": 2,
+      "cable": "24 AS120",
+      "owner": "EDNA",
+      "qty": 2,
+      "note": ""
+    },
+    {
+      "block": "direita",
+      "row": 1,
+      "col": 3,
+      "cable": "24 AS120",
+      "owner": "EDNA",
+      "qty": 2,
+      "note": ""
+    },
+    {
+      "block": "direita",
+      "row": 2,
+      "col": 0,
+      "cable": "",
+      "owner": "",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "direita",
+      "row": 2,
+      "col": 1,
+      "cable": "24 AS120",
+      "owner": "EDNA",
+      "qty": 1,
+      "note": "+ 12 AS80"
+    },
+    {
+      "block": "direita",
+      "row": 2,
+      "col": 2,
+      "cable": "24 AS120",
+      "owner": "EDNA",
+      "qty": 2,
+      "note": ""
+    },
+    {
+      "block": "direita",
+      "row": 2,
+      "col": 3,
+      "cable": "24 AS120",
+      "owner": "EDNA",
+      "qty": 2,
+      "note": ""
+    },
+    {
+      "block": "direita",
+      "row": 3,
+      "col": 0,
+      "cable": "",
+      "owner": "",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "direita",
+      "row": 3,
+      "col": 1,
+      "cable": "12 AS80",
+      "owner": "EDNA",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "block": "direita",
+      "row": 3,
+      "col": 2,
+      "cable": "12 AS80",
+      "owner": "EDNA",
+      "qty": 2,
+      "note": ""
+    },
+    {
+      "block": "direita",
+      "row": 3,
+      "col": 3,
+      "cable": "36 DD",
+      "owner": "OUTRO",
+      "qty": 1,
+      "note": ""
+    }
+  ]
+}

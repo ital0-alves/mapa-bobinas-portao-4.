@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mapa das Bobinas — Portão 4</title>
+<style>body{font-family:system-ui,sans-serif;margin:16px;background:#111;color:#eee}h1{font-size:22px}.grid{display:grid;gap:6px;margin:12px 0 24px}.principal{grid-template-columns:repeat(7,1fr)}.direita{grid-template-columns:repeat(4,1fr);max-width:640px}.cell{border-radius:8px;padding:8px;min-height:64px;font-size:13px;color:#111}.EDNA{background:#f7d154}.PABLO{background:#7db3f0}.OUTRO{background:#bbb}.vazio{background:#222;color:#777;border:1px dashed #555}.cable{font-weight:700}.owner{font-size:11px;opacity:.8}input{padding:10px;border-radius:8px;border:1px solid #444;background:#222;color:#eee;width:min(420px,90%)}.hit{outline:3px solid #fff}</style></head>
+<body><h1>Mapa das Bobinas — Portão 4</h1><p id="resumo"></p>
+<input id="busca" placeholder="Buscar cabo, ex.: 144 DD">
+<h2>Bloco principal</h2><div class="grid principal" id="principal"></div>
+<h2>Bloco da direita</h2><div class="grid direita" id="direita"></div>
+<script>
+fetch('dados.json').then(r=>r.json()).then(d=>{
+ const ocupadas=d.celulas.filter(c=>c.cable);
+ const total=ocupadas.reduce((s,c)=>s+(c.qty||1),0);
+ document.getElementById('resumo').textContent=total+' bobinas · '+ocupadas.length+' posições ocupadas · '+(d.celulas.length-ocupadas.length)+' vazias · atualizado em '+d.atualizado_em;
+ for(const bloco of ['principal','direita']){
+  const el=document.getElementById(bloco);
+  d.celulas.filter(c=>c.block===bloco).forEach(c=>{
+   const div=document.createElement('div');
+   div.className='cell '+(c.cable?(c.owner||'OUTRO'):'vazio');
+   div.dataset.texto=(c.cable+' '+c.owner+' '+c.note).toLowerCase();
+   div.innerHTML=c.cable?'<div class="cable">'+c.cable+(c.qty>1?' ×'+c.qty:'')+'</div><div class="owner">'+c.owner+(c.note?' · '+c.note:'')+'</div>':'vazio';
+   el.appendChild(div);
+  });
+ }
+ document.getElementById('busca').addEventListener('input',e=>{
+  const q=e.target.value.trim().toLowerCase();
+  document.querySelectorAll('.cell').forEach(c=>c.classList.toggle('hit',!!q&&c.dataset.texto.includes(q)));
+ });
+});
+</script></body></html>
